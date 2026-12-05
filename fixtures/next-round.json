@@ -33,6 +33,8 @@
   ],
   "receipt_at_legacy": 10470,
   "receipt_at_current": 10478,
+  "legacy_artifact": "next-race-59.bin",
+  "current_artifact": "next-race-59.zip",
   "prior_review_consumption": {
     "run": 48,
     "edition": "north-48-v1",

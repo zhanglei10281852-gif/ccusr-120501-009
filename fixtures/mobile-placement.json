@@ -50,7 +50,7 @@
     {
       "device": "car-3",
       "scope": "area-east",
-      "can_reach_mm": [
+      "can_reach_cm": [
         [
           23,
           12
@@ -82,17 +82,17 @@
     {
       "device": "car-5",
       "scope": "area-lower",
-      "can_reach_mm": [
+      "can_reach_cm": [
         [
           23,
           13
         ],
         [
-          28,
+          29,
           13
         ],
         [
-          28,
+          29,
           20
         ],
         [
@@ -104,7 +104,7 @@
         26.8,
         16.1
       ],
-      "actual_at": 10030,
+      "actual_at": 10075,
       "cross_span_cm": [
         26.2,
         28.7
@@ -139,7 +139,9 @@
         25.0,
         26.0
       ],
-      "coverage": "partial"
+      "coverage": "partial",
+      "data": "supplement-frame-31.pgm",
+      "capture_tick": 809
     },
     {
       "camera": "cam-6",
@@ -151,7 +153,29 @@
         26.2,
         28.3
       ],
-      "coverage": "partial"
+      "coverage": "partial",
+      "data": "supplement-frame-55.pgm",
+      "capture_tick": 102
+    }
+  ],
+  "capture_clocks": [
+    {
+      "camera": 4,
+      "boot": 7,
+      "tick": 809,
+      "common": [
+        9869,
+        9871
+      ]
+    },
+    {
+      "camera": 6,
+      "boot": 3,
+      "tick": 102,
+      "common": [
+        10109,
+        10111
+      ]
     }
   ],
   "physical_calibration": "不同设备落点仅来自候选动作后回读。之前的亮沿档不能解释第四代门架在后续落点的通过。"

@@ -32,9 +32,13 @@
     {
       "run": 48,
       "lane": "lane-north",
-      "already_started": 8010,
       "needs": "review",
-      "resume": 8440
+      "resume": 8440,
+      "desk_start_recorded_at": 8010,
+      "physical_start_common": [
+        8004,
+        8007
+      ]
     },
     {
       "run": 52,
