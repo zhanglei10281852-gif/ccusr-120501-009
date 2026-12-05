@@ -1,0 +1,52 @@
+{
+  "site": "desk-north",
+  "consumed_prior": {
+    "round": 48,
+    "manifest": "old-n-2",
+    "at": 9510,
+    "format": "reference-v2"
+  },
+  "request": {
+    "id": "seen-late-7",
+    "at": 9630,
+    "refers_to_camera": 4,
+    "frame": 29,
+    "crop_px": [
+      4,
+      3,
+      4,
+      3
+    ],
+    "reported_gate": "near-south",
+    "observed_position_cm": [
+      27,
+      16
+    ]
+  },
+  "new_actions": [
+    {
+      "id": "seen-late-7",
+      "now": "car-3",
+      "phase": "arm-request",
+      "received": 9710
+    },
+    {
+      "id": "seen-late-7",
+      "now": "car-3",
+      "phase": "physical-mounted",
+      "received": 9840,
+      "gate_pos_cm": [
+        26,
+        15
+      ],
+      "camera_yaw": "mirror-B"
+    },
+    {
+      "id": "seen-late-7",
+      "now": "desk-north",
+      "phase": "read-baseline",
+      "received": 9880,
+      "field_patch": "row-2"
+    }
+  ]
+}

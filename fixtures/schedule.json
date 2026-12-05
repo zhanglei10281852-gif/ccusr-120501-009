@@ -1,0 +1,56 @@
+{
+  "minimum": {
+    "lane-north": {
+      "kind": "range",
+      "max_width_ms": 22,
+      "due": 10100
+    },
+    "lane-south": {
+      "kind": "range",
+      "max_width_ms": 20,
+      "due": 10300
+    }
+  },
+  "full_commitment": {
+    "count": 1,
+    "width_ms": 3,
+    "choose_after_time": 8230,
+    "due": 10000
+  },
+  "reference": {
+    "device": "dual-tick",
+    "window": [
+      8230,
+      8890
+    ],
+    "time_each_direction_ms": 410,
+    "carry_ms": 180,
+    "port_capacity": 1
+  },
+  "competitors": [
+    {
+      "run": 48,
+      "lane": "lane-north",
+      "already_started": 8010,
+      "needs": "review",
+      "resume": 8440
+    },
+    {
+      "run": 52,
+      "lane": "lane-south",
+      "already_started": null,
+      "needs": "first-run",
+      "opens": 8730
+    }
+  ],
+  "camera_availability": {
+    "lane-north": [
+      "cam-4",
+      "alternate-h2"
+    ],
+    "lane-south": [
+      "cam-4",
+      "alternate-h8"
+    ]
+  }
+}

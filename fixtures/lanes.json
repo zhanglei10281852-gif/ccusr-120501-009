@@ -1,0 +1,96 @@
+{
+  "lanes": [
+    {
+      "id": "lane-north",
+      "gate_from": [
+        15,
+        33
+      ],
+      "gate_to": [
+        18,
+        36
+      ],
+      "level": "traction-3"
+    },
+    {
+      "id": "lane-south",
+      "gate_from": [
+        25,
+        13
+      ],
+      "gate_to": [
+        29,
+        16
+      ],
+      "level": "traction-4"
+    }
+  ],
+  "detector_map": [
+    {
+      "detector": 1,
+      "input": 4,
+      "boot": 3,
+      "site": "north-start",
+      "marker": "arrow-27"
+    },
+    {
+      "detector": 1,
+      "input": 5,
+      "boot": 3,
+      "site": "north-finish",
+      "marker": "arrow-31"
+    },
+    {
+      "detector": 1,
+      "input": 4,
+      "boot": 4,
+      "site": "warmup-return",
+      "marker": "arrow-27"
+    },
+    {
+      "detector": 2,
+      "input": 7,
+      "boot": 10,
+      "site": "south-gate",
+      "marker": "arrow-53"
+    }
+  ],
+  "clocks": [
+    {
+      "id": "ctr-1",
+      "boot": 3,
+      "tick": 10,
+      "common": [
+        8004,
+        8007
+      ]
+    },
+    {
+      "id": "ctr-1",
+      "boot": 4,
+      "tick": 12,
+      "common": [
+        9190,
+        9200
+      ]
+    },
+    {
+      "id": "ctr-2",
+      "boot": 10,
+      "tick": 5,
+      "common": [
+        8915,
+        8922
+      ]
+    },
+    {
+      "id": "cam-4",
+      "boot": 6,
+      "tick": 50,
+      "common": [
+        9000,
+        9004
+      ]
+    }
+  ]
+}

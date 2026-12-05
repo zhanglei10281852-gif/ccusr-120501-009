@@ -1,0 +1,71 @@
+{
+  "first_choice_after": 8230,
+  "when_reference_north": {
+    "dual_tick": [
+      8230,
+      8820
+    ],
+    "verified_run": 48,
+    "north_precise_finish": [
+      9481,
+      9483
+    ],
+    "south_minimum_release": [
+      8734,
+      8741
+    ],
+    "south_run": 52,
+    "south_result": [
+      9730,
+      9748
+    ],
+    "receivers": [
+      {
+        "station": "desk-north",
+        "run": 48,
+        "type": "engineering-precision",
+        "at": 9510
+      },
+      {
+        "station": "desk-south",
+        "run": 52,
+        "type": "training-range",
+        "at": 9780
+      }
+    ]
+  },
+  "when_reference_south": {
+    "dual_tick": [
+      8240,
+      8830
+    ],
+    "verified_run": 52,
+    "south_precise_finish": [
+      9510,
+      9512
+    ],
+    "north_minimum_start": [
+      8008,
+      8022
+    ],
+    "north_run": 48,
+    "north_result": [
+      9450,
+      9469
+    ],
+    "receivers": [
+      {
+        "station": "desk-north",
+        "run": 48,
+        "type": "training-range",
+        "at": 9520
+      },
+      {
+        "station": "desk-south",
+        "run": 52,
+        "type": "engineering-precision",
+        "at": 9540
+      }
+    ]
+  }
+}

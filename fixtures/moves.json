@@ -1,0 +1,109 @@
+{
+  "positions": [
+    {
+      "version": "track-A",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "field": [
+        [
+          10,
+          14
+        ],
+        [
+          24,
+          19
+        ],
+        [
+          10,
+          26
+        ]
+      ],
+      "valid_until": 8310
+    },
+    {
+      "version": "track-B",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "field": [
+        [
+          13,
+          14
+        ],
+        [
+          27,
+          19
+        ],
+        [
+          13,
+          26
+        ]
+      ],
+      "valid_from": 8310
+    }
+  ],
+  "view_limits": [
+    {
+      "camera": 4,
+      "mount": "mirror-B",
+      "world_bounds": [
+        [
+          25,
+          12
+        ],
+        [
+          30,
+          12
+        ],
+        [
+          30,
+          18
+        ],
+        [
+          24,
+          18
+        ]
+      ],
+      "uses_version": "track-B"
+    }
+  ],
+  "new_gate_actual": [
+    {
+      "frame": "bolt-6",
+      "device": "field-north",
+      "at": 8520,
+      "site": "north-start",
+      "accepts": "track-B"
+    },
+    {
+      "frame": "bolt-7",
+      "device": "field-south",
+      "at": 8722,
+      "site": "south-gate",
+      "accepts": "track-B"
+    }
+  ]
+}
