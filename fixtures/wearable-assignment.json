@@ -1,0 +1,62 @@
+{
+  "bracelets": [
+    {
+      "wearable": 51,
+      "borrower": "junior-8",
+      "run": 48,
+      "accepted_at": 7720,
+      "returned_at": 9560,
+      "tags": [
+        4
+      ]
+    },
+    {
+      "wearable": 51,
+      "borrower": "junior-11",
+      "run": 59,
+      "claimed_at": 9580,
+      "actual_start_at": 9720,
+      "tags": [
+        5
+      ]
+    }
+  ],
+  "anchors": [
+    {
+      "wearable": 51,
+      "boot": 4,
+      "local": 401,
+      "common": [
+        7980,
+        7986
+      ]
+    },
+    {
+      "wearable": 51,
+      "boot": 5,
+      "local": 4,
+      "common": [
+        9718,
+        9720
+      ]
+    }
+  ],
+  "crossings": [
+    {
+      "round": 59,
+      "receiver": "borrow-table",
+      "wearable": 51,
+      "boot": 5,
+      "adoption_at": 9720,
+      "input": "release-control-91"
+    },
+    {
+      "round": 48,
+      "receiver": "judge-n",
+      "wearable": 51,
+      "boot": 4,
+      "raw_late_at": 9760,
+      "emitted_before_return": true
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{"where": "south", "epoch": 17, "boot": 7, "event": "command_set", "aim": "track-B", "run": 52, "tick": 333, "cloud_at": 8770}
+{"where": "south", "epoch": 17, "boot": 7, "event": "armed", "aim": "track-B", "run": 52, "tick": 374, "cloud_at": 8825}
+{"where": "south", "epoch": 17, "boot": 7, "event": "beam-crossing", "input": 17, "run": 52, "tick": 391, "cloud_at": 8841}
+{"where": "south", "epoch": 17, "boot": 7, "event": "disarmed", "tick": 1100, "cloud_at": 9551}
+{"where": "south", "epoch": 18, "boot": 8, "event": "command_set", "aim": "track-C", "run": 59, "tick": 2, "cloud_at": 9630}
+{"where": "south", "epoch": 18, "boot": 8, "event": "armed", "aim": "track-C", "run": 59, "tick": 61, "cloud_at": 9690}

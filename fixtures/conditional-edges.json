@@ -1,0 +1,128 @@
+{
+  "when_reference_north": {
+    "anchors": [
+      {
+        "name": "reference-x",
+        "site": "north-finish",
+        "boot": 2,
+        "local": 441,
+        "common": [
+          9481,
+          9483
+        ]
+      },
+      {
+        "name": "coarse-s",
+        "site": "south-gate",
+        "boot": 10,
+        "local": 35,
+        "common": [
+          8734,
+          8741
+        ]
+      },
+      {
+        "name": "coarse-s-finish",
+        "site": "south-gate-finish",
+        "boot": 5,
+        "local": 101,
+        "common": [
+          9730,
+          9748
+        ]
+      }
+    ],
+    "captured_raw": [
+      {
+        "station": "north",
+        "kind": "beam-crossing",
+        "run": 48,
+        "device": "reference-x",
+        "boot": 2,
+        "tick": 441,
+        "seq": 143
+      },
+      {
+        "station": "south",
+        "kind": "start-physical",
+        "run": 52,
+        "device": "coarse-s",
+        "boot": 10,
+        "tick": 35,
+        "seq": 90
+      },
+      {
+        "station": "south",
+        "kind": "beam-crossing",
+        "run": 52,
+        "device": "coarse-s-finish",
+        "boot": 5,
+        "tick": 101,
+        "seq": 13
+      }
+    ]
+  },
+  "when_reference_south": {
+    "anchors": [
+      {
+        "name": "reference-x",
+        "site": "south-gate-finish",
+        "boot": 2,
+        "local": 713,
+        "common": [
+          9510,
+          9512
+        ]
+      },
+      {
+        "name": "coarse-n",
+        "site": "north-finish",
+        "boot": 3,
+        "local": 1436,
+        "common": [
+          9450,
+          9469
+        ]
+      },
+      {
+        "name": "high-precise-start-s",
+        "site": "south-gate",
+        "boot": 7,
+        "local": 391,
+        "common": [
+          8840,
+          8842
+        ]
+      }
+    ],
+    "captured_raw": [
+      {
+        "station": "south",
+        "kind": "start-physical",
+        "run": 52,
+        "device": "high-precise-start-s",
+        "boot": 7,
+        "tick": 391,
+        "seq": 109
+      },
+      {
+        "station": "south",
+        "kind": "beam-crossing",
+        "run": 52,
+        "device": "reference-x",
+        "boot": 2,
+        "tick": 713,
+        "seq": 36
+      },
+      {
+        "station": "north",
+        "kind": "beam-crossing",
+        "run": 48,
+        "device": "coarse-n",
+        "boot": 3,
+        "tick": 1436,
+        "seq": 205
+      }
+    ]
+  }
+}

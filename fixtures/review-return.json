@@ -2,9 +2,10 @@
   "site": "desk-north",
   "consumed_prior": {
     "round": 48,
-    "manifest": "old-n-2",
+    "manifest": "north-48-v1",
     "at": 9510,
-    "format": "reference-v2"
+    "format": "reference-v2",
+    "archive": "review-current.zip"
   },
   "request": {
     "id": "seen-late-7",
@@ -21,7 +22,13 @@
     "observed_position_cm": [
       27,
       16
-    ]
+    ],
+    "actual_photographed_at": [
+      9025,
+      9029
+    ],
+    "use_as_north_crossing_proof": false,
+    "nature": "需要用同帧视域之外的数据复议，不可由本图复算作已核实北线。"
   },
   "new_actions": [
     {
