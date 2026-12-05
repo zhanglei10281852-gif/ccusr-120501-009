@@ -45,8 +45,8 @@
       9512
     ],
     "north_minimum_start": [
-      8008,
-      8022
+      8004,
+      8007
     ],
     "north_run": 48,
     "north_result": [
@@ -66,6 +66,11 @@
         "type": "engineering-precision",
         "at": 9540
       }
+    ],
+    "south_precise_start": [
+      8840,
+      8842
     ]
-  }
+  },
+  "intervals": "所有给绝对时刻；区别于最终成绩文件用时区间。"
 }

@@ -7,25 +7,26 @@
     },
     "lane-south": {
       "kind": "range",
-      "max_width_ms": 20,
+      "max_width_ms": 25,
       "due": 10300
     }
   },
   "full_commitment": {
     "count": 1,
-    "width_ms": 3,
+    "max_split_uncertainty_ms": 5,
     "choose_after_time": 8230,
     "due": 10000
   },
   "reference": {
     "device": "dual-tick",
-    "window": [
+    "time_each_direction_ms": 410,
+    "carry_ms": 180,
+    "port_capacity": 1,
+    "deployment_window": [
       8230,
       8890
     ],
-    "time_each_direction_ms": 410,
-    "carry_ms": 180,
-    "port_capacity": 1
+    "stays_deployed_through": 9870
   },
   "competitors": [
     {

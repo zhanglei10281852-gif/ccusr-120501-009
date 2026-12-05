@@ -12,6 +12,16 @@
         ]
       },
       {
+        "name": "retained-north-counter",
+        "site": "north-start",
+        "boot": 3,
+        "local": 10,
+        "common": [
+          8004,
+          8007
+        ]
+      },
+      {
         "name": "coarse-s",
         "site": "south-gate",
         "boot": 10,
@@ -33,6 +43,15 @@
       }
     ],
     "captured_raw": [
+      {
+        "station": "north",
+        "kind": "start-physical",
+        "run": 48,
+        "device": "retained-north-counter",
+        "boot": 3,
+        "tick": 10,
+        "seq": 251
+      },
       {
         "station": "north",
         "kind": "beam-crossing",
@@ -85,6 +104,16 @@
         ]
       },
       {
+        "name": "retained-north-counter",
+        "site": "north-start",
+        "boot": 3,
+        "local": 10,
+        "common": [
+          8004,
+          8007
+        ]
+      },
+      {
         "name": "high-precise-start-s",
         "site": "south-gate",
         "boot": 7,
@@ -96,6 +125,15 @@
       }
     ],
     "captured_raw": [
+      {
+        "station": "north",
+        "kind": "start-physical",
+        "run": 48,
+        "device": "retained-north-counter",
+        "boot": 3,
+        "tick": 10,
+        "seq": 251
+      },
       {
         "station": "south",
         "kind": "start-physical",

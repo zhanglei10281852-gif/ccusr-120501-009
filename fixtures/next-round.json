@@ -1,0 +1,42 @@
+{
+  "run": 59,
+  "identity": "junior-11",
+  "band": 51,
+  "run_generation": 18,
+  "adopted_map": "track-C",
+  "next_round_device_clock": {
+    "device": "south-7",
+    "boot": 8,
+    "tick": 90,
+    "common": [
+      9719,
+      9720
+    ]
+  },
+  "physically_completed": [
+    {
+      "device": "south-7",
+      "boot": 8,
+      "seq": 2,
+      "kind": "release",
+      "scope": "start",
+      "tick": 90
+    },
+    {
+      "device": "south-7",
+      "boot": 8,
+      "seq": 3,
+      "kind": "beam-crossing",
+      "scope": "finish",
+      "tick": 798
+    }
+  ],
+  "receipt_at_legacy": 10470,
+  "receipt_at_current": 10478,
+  "prior_review_consumption": {
+    "run": 48,
+    "edition": "north-48-v1",
+    "received": 9510,
+    "is_independent_from_run59": true
+  }
+}

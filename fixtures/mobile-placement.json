@@ -1,0 +1,158 @@
+{
+  "applies_to": "seen-late-7",
+  "target_px": [
+    4,
+    3,
+    4,
+    3
+  ],
+  "camera_mount_actual": [
+    {
+      "device": "cam-4",
+      "boot": 6,
+      "view": "mirror-B",
+      "applied_from": 8400,
+      "pixels_to_site": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            29.5,
+            12.3
+          ]
+        ],
+        [
+          [
+            15,
+            0
+          ],
+          [
+            24.2,
+            12.1
+          ]
+        ],
+        [
+          [
+            0,
+            11
+          ],
+          [
+            29.6,
+            18.1
+          ]
+        ]
+      ]
+    }
+  ],
+  "placements": [
+    {
+      "device": "car-3",
+      "scope": "area-east",
+      "can_reach_mm": [
+        [
+          23,
+          12
+        ],
+        [
+          30,
+          12
+        ],
+        [
+          30,
+          20
+        ],
+        [
+          23,
+          20
+        ]
+      ],
+      "actual": [
+        26.0,
+        15.0
+      ],
+      "actual_at": 9840,
+      "cross_span_cm": [
+        24.9,
+        26.1
+      ],
+      "epoch": 6
+    },
+    {
+      "device": "car-5",
+      "scope": "area-lower",
+      "can_reach_mm": [
+        [
+          23,
+          13
+        ],
+        [
+          28,
+          13
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          23,
+          20
+        ]
+      ],
+      "actual": [
+        26.8,
+        16.1
+      ],
+      "actual_at": 10030,
+      "cross_span_cm": [
+        26.2,
+        28.7
+      ],
+      "epoch": 4
+    }
+  ],
+  "approach_bookings": [
+    {
+      "ref": "run59-open",
+      "region": "area-east",
+      "from": 9650,
+      "through": 9800,
+      "details": "head-to-tail release"
+    },
+    {
+      "ref": "run63-review",
+      "region": "area-lower",
+      "from": 9960,
+      "through": 10070,
+      "details": "camera follow-up"
+    }
+  ],
+  "actual_capture": [
+    {
+      "camera": "cam-4",
+      "boot": 7,
+      "frame": 31,
+      "epoch": 6,
+      "at": 9870,
+      "window": [
+        25.0,
+        26.0
+      ],
+      "coverage": "partial"
+    },
+    {
+      "camera": "cam-6",
+      "boot": 3,
+      "frame": 55,
+      "epoch": 4,
+      "at": 10110,
+      "window": [
+        26.2,
+        28.3
+      ],
+      "coverage": "partial"
+    }
+  ],
+  "physical_calibration": "不同设备落点仅来自候选动作后回读。之前的亮沿档不能解释第四代门架在后续落点的通过。"
+}
