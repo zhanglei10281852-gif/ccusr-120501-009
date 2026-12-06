@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "icetimer"
+version = "0.1.0"
+description = "冰雪市集体验赛计时与复核服务（合成赛道、设备与虚构选手）"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools]
+packages = ["icetimer"]
